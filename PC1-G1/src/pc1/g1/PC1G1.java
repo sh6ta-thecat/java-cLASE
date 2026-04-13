@@ -4,17 +4,16 @@
  */
 package pc1.g1;
 
-/**
- *
- * @author UPSJB
- */
 public class PC1G1 {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+        // Creamos la instancia del formulario App
+        App ventana = new App();
+        
+        // La hacemos visible
+        ventana.setVisible(true);
+        
+        // (Opcional) La centramos en la pantalla
+        ventana.setLocationRelativeTo(null);
     }
-    
 }
