@@ -1,0 +1,12 @@
+Pregunta 1
+20
+ puntos
+El administrador de una plataforma de videojuegos quiere llevar un control de los títulos disponibles. El registro debe incluir: el nombre del videojuego, el desarrollador, el año de lanzamiento, niveles, la dificultad, el país de origen del estudio y la fecha de registro.
+
+Por funcionalidad se requiere:
+
+Tener un listado de los videojuegos.
+El nombre del videojuego deberá empezar por la letra c hasta la y, en minúscula.
+Gestionar el formato EEUU - MM/DD/AAAA
+Por política de innovación, solo se admitirán videojuegos en el rango de 5 a 9 años de antigüedad.
+Plantear la solución bajo las semanas 1 y 2.
